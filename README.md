@@ -6,7 +6,7 @@
 
 A game hero reviews the player who skipped the most important cutscene of their life:
 
-> One star. My father's dying words named his killer, and you mashed B to skip them. Forty hours later I'm still stabbing whoever you point at, hoping one of them is the guy.
+> One star. My father named his killer with his last breath, and you skipped it to save nine seconds. Six hundred corpses later, I'm still hoping one of them was the guy.
 
 ## Run
 
