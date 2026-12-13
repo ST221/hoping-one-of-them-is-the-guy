@@ -1,10 +1,11 @@
 """Writes a game hero's one-line review of the player to entry.txt.
 
-The hero's father named his killer with his last breath, in a cutscene
-the player skipped to save nine seconds. Six hundred corpses into the
-revenge quest, the hero still does not know who to avenge, and reviews
-the player accordingly: the trade of nine seconds for a lifetime of
-guessing is the joke, and the body count is the punch.
+Every player bunny-hops everywhere; only the knight pays for it in
+dignity. The line sets up a solemn oath, then lists where the hopping
+happens, each place graver than the last, and ends on the knight
+circling the mentor's coffin in little jumps. An earlier take (a
+skipped cutscene that hid the father's killer) ranked mid-field: the
+punchline needed a second read.
 """
 
 import os
@@ -14,9 +15,8 @@ MAX_CHARS = 199
 RATING = "One star."
 
 REVIEW = (
-    f"{RATING} My father named his killer with his last breath, and you "
-    "skipped it to save nine seconds. Six hundred corpses later, I'm still "
-    "hoping one of them was the guy."
+    f"{RATING} I am a knight of the realm, sworn to the crown, and you make "
+    "me hop. Up stairs. Into the throne room. Around my mentor's coffin."
 )
 
 
