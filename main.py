@@ -1,22 +1,23 @@
 """Writes a game hero's one-line review of the player to entry.txt.
 
-Every player bunny-hops everywhere; only the knight pays for it in
-dignity. The line sets up a solemn oath, then lists where the hopping
-happens, each place graver than the last, and ends on the knight
-circling the mentor's coffin in little jumps. An earlier take (a
-skipped cutscene that hid the father's killer) ranked mid-field: the
-punchline needed a second read.
+Every player wanders off from the main quest; only the hero has to
+live with it. The princess has waited sixty hours in her tower while
+the player fishes, and the hero, now a master angler, is the one who
+has to face her. The sting is fond, not cruel. The bunny-hopping
+knight before this ranked mid-field (875 of 5,087): a familiar meme
+with no feeling under it.
 """
 
 import os
 from pathlib import Path
 
 MAX_CHARS = 199
-RATING = "One star."
+RATING = "Two stars."
 
 REVIEW = (
-    f"{RATING} I am a knight of the realm, sworn to the crown, and you make "
-    "me hop. Up stairs. Into the throne room. Around my mentor's coffin."
+    f"{RATING} The princess has been locked in the tower for 60 hours while "
+    "you make me fish. I'm level 99 at fishing now. I don't know how to "
+    "tell her."
 )
 
 
